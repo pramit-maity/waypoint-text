@@ -1,0 +1,5 @@
+/target/
+**/target/
+/.vs/
+.DS_Store
+Thumbs.db
