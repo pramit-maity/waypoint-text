@@ -1,0 +1,66 @@
+Waypoint Community License 1.0
+
+Copyright (c) 2026 Pramit Maity and the respective Waypoint contributors
+
+1. Scope
+
+This license covers the original Waypoint software, documentation and artwork
+supplied with this license, to the extent that the respective rights holders
+can license that material. Each contributor licenses only their own work.
+
+Third-party material and files with separate license terms remain subject to
+those terms. This includes vendored code, fonts, datasets, test fixtures and
+dependencies supplied under their own licenses. Nothing here limits rights
+under another applicable license, rights already granted for earlier copies
+or rights available under law without permission.
+
+2. Permission
+
+Subject to the conditions below, each rights holder gives you a worldwide,
+nonexclusive, royalty-free copyright license to use, study, build, reproduce,
+modify and test the covered work, create derivative works, and contribute
+changes. You may share the original or modified work in source or executable
+form free of charge, including by publishing a fork.
+
+3. Credit and accurate authorship
+
+Keep all copyright, authorship and license notices. Include this license
+and the following credit with every distributed copy or substantial portion
+of the covered work, including a modified version.
+
+    Based on Waypoint Browser by Pramit Maity and contributors
+    https://github.com/pramit-maity/waypoint-browser
+
+Put the credit in the README or accompanying documentation for source,
+and in the About screen, license file or accompanying documentation for
+executables. Identify your changes and clearly distinguish a modified
+version from an official Waypoint release. You may claim your own work.
+You may not claim another person's work as your own, present yourself as
+the original author of Waypoint, or imply endorsement without permission.
+
+4. No sale
+
+Without separate written permission from the relevant rights holders, you
+may not sell, rent or commercially license the covered work or a modified
+version, charge for access to a copy, or include it in a paid product or
+subscription. This applies to source and executable forms and substantial
+portions of either. You may charge for independent services such as support
+or development if payment is not required to obtain or use the covered work.
+No permission to use a project name or logo as your own brand is granted.
+
+5. Contributions
+
+If you intentionally submit changes for inclusion, you agree to license
+your original contribution under these same terms unless a separate written
+agreement applies. You keep ownership of your contribution. Contributions to
+separately licensed files must comply with those files' applicable licenses.
+
+6. Termination and disclaimer
+
+The permissions under this license end if you violate its conditions. People
+who received copies directly or indirectly retain their own permissions
+while they comply. To the extent permitted by law, the work is provided
+as is, without warranties, including merchantability, fitness for a
+particular purpose or noninfringement. The authors and contributors are
+not liable for losses or damages arising from use or distribution of the
+work to the extent permitted by law.
