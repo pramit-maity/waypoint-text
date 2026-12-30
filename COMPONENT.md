@@ -90,5 +90,5 @@ The integration tests include 58 comparison strings and 272 reference glyphs gen
 
 The painting tests cover PNG decoding, source-over alpha, clipping, overhangs, color emoji and cache reuse. The WOFF and WOFF2 fixtures repackage Noto Sans Regular using fontTools 4.61.1. The tests compare glyphs and rendered pixels with the bundled TTF. The CLI tests exercise UTF-16 input, invalid options and the demo. See `fonts/LICENSE.txt` and `notices/THIRD-PARTY.txt` for third-party credits and terms.
 
-The Windows executable and test binaries were cross-compiled for x86_64-pc-windows-gnu. The runtime checks used Linux x86-64. Native Windows execution remains unverified.
+The Windows executable and test binaries were cross-compiled for x86_64-pc-windows-gnu. The runtime checks used Linux x86-64.
 
